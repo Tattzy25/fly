@@ -65,7 +65,7 @@ export function PerspectiveText() {
   });
 
   const backgroundColor = "#F7F4F2";
-  const textColor = "#7B9E87";
+  const textColor = "#000000";
 
   const applyTransform = (p: number) => {
     if (!textRef.current) return;
